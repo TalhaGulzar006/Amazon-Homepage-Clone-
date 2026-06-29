@@ -1,0 +1,481 @@
+*
+{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    border: border-box;
+    color: white;
+}
+
+.navbar
+{
+    height: 60px;
+    background-color: #161819;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+
+.nav-address
+{
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-address2
+{
+    height: 60%;
+    width: 100%;
+}
+
+.nav-logo
+{
+height: 50px;
+width: 117px;
+}
+
+.logo{
+    height: 50px;
+    background-image: url("Amazon-log.png");
+    background-size: cover;
+    width: 100%;
+}
+
+.border
+{
+    border: 2px solid transparent;
+}
+
+.border:hover
+{
+    border: 2px solid white;
+}
+
+
+.add-1
+{
+    color: #cccccc;
+    font-size: 0.7rem;
+    margin-left: 20px;
+}
+
+.add-2
+{
+    color: #ffffff;
+    font-size: 0.85rem;
+    font-weight: bolder;
+} 
+
+.nav-icon
+{
+    display: flex;
+    align-items: center;
+    
+}
+
+.nav-search
+{
+    display: flex;
+    height: 60px;
+    width: 620px;
+    align-items: center;
+    /* background-color: rgb(255, 174, 0);
+    border-radius: 10px; */
+}
+
+.navborder
+{
+    display: flex;
+    height: 40px;
+    width: 100%;
+    border: 5px solid transparent;
+    border-radius: 10px;
+}
+
+.navborder:hover
+{
+    border: 5px solid rgb(255, 196, 0);
+}
+.search
+{
+    color: #0F1111;
+    height: 40px;
+    border: none;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    text-align: center;
+}
+
+.search-bar
+{
+    height: 38px;
+    width :100%;
+    border: none;
+    font: 1rem;
+}
+
+.nav-icon1
+{
+    font-size: 25px;
+    height: 40px;
+    width: 45px;
+    background-color: rgb(255, 174, 0);
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.signin
+{
+    height: 60px;
+    width: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.signinborder
+{
+    height: 50px;
+    width: 95%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    align-content: center;
+
+}
+.signinborder1
+{
+    height: 50px;
+    width: 80%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    align-content: center;
+
+}
+
+
+.signin-1
+{
+    font-size: 0.7rem;
+}
+
+.signin-2
+{
+    font-size: 0.85rem;
+    font-weight: bolder;
+}
+.cart-item
+{
+    height: 60px;
+    width: 75px;
+    display: flex;
+    align-items: center;
+}
+
+.cart-image
+{
+    font-size: 30px;
+}
+
+
+.cartborder
+{
+    height: 50px;
+    width: 80px;
+    border: 2px solid transparent;
+    display: flex;
+    align-items: center;
+}
+
+.carttext
+{
+    font: 0.8rem;
+    font-weight: bolder;
+}
+
+.nav2
+{
+    height: 39px;
+    background-color: #282b2d;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.nav2-1
+{
+    height: 90%;
+    width: 58px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav2-1 p
+{
+    font-size: 0.9rem;
+}
+
+.nav2-2
+{
+ height: 90%;
+ width: 940px;
+ display: flex;
+ align-items: center;
+}
+
+.nav2-2 p
+{
+    font-size: 0.9rem;
+    margin-left: 20px;
+}
+
+.nav2-3
+{
+    height: 90%;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.9rem;
+}
+
+.hero-section
+{
+    background-image: url("hero_section_image.jpg");
+    background-size: cover;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.hero-section-1 
+{
+    background-color: rgb(222, 203, 203);
+    width: 82%;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.hero-section-1 p
+{
+    color:  #282b2d;
+}
+
+.hero-section-1 a
+{
+    color:  #007185;
+}
+
+.boxes
+{
+    background-color: #cccccc7b;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.box1,.box2,.box3,.box4,.box5,.box6,.box7,.box8
+{
+    color: black;
+    height: 300px;
+    width: 23%;
+    border-radius: 7px;
+    background-color: #ffffff;
+    margin-top: 20px;
+    
+}
+
+.box1 p
+{
+    color: black;
+    font-size: 1.3rem;
+    font-weight: bolder;
+    margin: 14px;
+}
+
+.box1-1
+{
+    height: 70%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.box1-image
+{
+    height: 100%;
+    width: 90%;
+    background-image: url("box1.jpg");
+    background-size: cover; 
+}
+
+.box1 a
+{
+    display: block;
+    color: #007185;
+    font-size: 0.80rem;
+    margin: 14px;
+
+}
+
+.box2-image
+{
+    height: 100%;
+    width: 90%;
+    background-image: url("box2.jpg");
+    background-size: cover; 
+}
+
+.box3-image
+{
+    height: 100%;
+    width: 90%;
+    background-image: url("box3.jpg");
+    background-size: cover; 
+}
+
+.box4-image
+{
+    height: 100%;
+    width: 90%;
+    background-image: url("box4.jpg");
+    background-size: cover; 
+}
+
+.box5-image
+{
+    height: 100%;
+    width: 90%;
+    background-image: url("box5.jpg");
+    background-size: cover; 
+}
+
+.box6-image
+{
+    height: 100%;
+    width: 90%;
+    background-image: url("box6.jpg");
+    background-size: cover; 
+}
+
+.box7-image
+{
+    height: 100%;
+    width: 90%;
+    background-image: url("box7.jpg");
+    background-size: cover; 
+}
+
+.box8-image
+{
+    height: 100%;
+    width: 90%;
+    background-image: url("box8.jpg");
+    background-size: cover; 
+}
+
+.footer-1
+{
+    height: 50px;
+    width: 100%;
+    background-color: #282c2d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+}
+
+.footer-2
+{
+    height: 500px;
+    width: 100%;
+    background-color: #161819;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: baseline;
+}
+
+
+
+.footer-list {
+    list-style: none;      /* removes bullet points */
+    padding: 0;            /* removes left space */
+    margin: 0;             /* optional: removes extra space */
+}
+
+.footer-list li{
+    line-height: 27px;
+    font-size: 0.85rem;
+}
+
+.h3foot
+{
+    line-height: 40px;
+}
+
+.footer-2-1,.footer-2-2,.footer-2-3,.footer-2-4
+{
+    margin-top: 70px;
+}
+
+.footer-3
+{
+ background-color: #161819;
+ height: 65px;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ border-top: 1px solid whitesmoke;
+}
+
+.footer-3-1
+{
+ 
+ height: 70%;
+ width: 100px;
+ background-image: url("Amazon-log.png");
+ background-size: cover;
+}
+
+.footer-4
+{
+background-color: #282c2d;
+height: 100px;
+}
+.footer-4 p
+{
+    text-align: center;
+}
+
+.footer-4-1
+{
+height: 60%;
+display: flex;
+justify-content: space-evenly;
+align-items: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
